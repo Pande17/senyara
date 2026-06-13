@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F3EFE8" />
+    <meta
+      name="description"
+      content="SENYARA — Modern heritage dining where natural materials, seasonal produce, and slow craft meet. Reserve a table in the heart of the city."
+    />
+    <meta property="og:title" content="SENYARA — Modern Heritage Dining" />
+    <meta
+      property="og:description"
+      content="A sunlit dining room of stone, bronze, and seasonal produce. Reserve your table at SENYARA."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts: Zalando Sans Expanded (per DESIGN.md) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>SENYARA — Modern Heritage Dining</title>
+  </head>
+  <body class="bg-warm-stone text-soft-black antialiased">
+    <!-- Skip to content for screen readers / keyboard -->
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 btn btn-primary"
+    >
+      Skip to content
+    </a>
+
+    <!-- ============ HEADER ============ -->
+    <header
+      data-header
+      class="fixed top-0 inset-x-0 z-40 transition-all duration-300"
+    >
+      <div class="container-x">
+        <nav
+          class="flex items-center justify-between mt-2 rounded-pill bg-warm-stone/80 backdrop-blur-md border border-mist-gray/60 px-3 md:px-4"
+          aria-label="Primary"
+        >
+          <!-- Brand -->
+          <a
+            href="#top"
+            class="flex items-center gap-1 py-2"
+            aria-label="SENYARA home"
+          >
+            <span
+              class="inline-flex items-center justify-center w-5 h-5 rounded-full"
+              style="background-color: #b08a5a"
+              aria-hidden="true"
+            >
+              <span class="block w-1 h-1 bg-ink-black rounded-full"></span>
+            </span>
+            <span class="t-body-lg tracking-widest text-soft-black">SENYARA</span>
+          </a>
+
+          <!-- Desktop links -->
+          <ul class="hidden md:flex items-center gap-0.5">
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#menu">Menu</a></li>
+            <li><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+
+          <!-- CTA + mobile toggle -->
+          <div class="flex items-center gap-1">
+            <a
+              href="#contact"
+              class="hidden md:inline-flex btn btn-primary"
+              style="height: 40px; padding: 8px 24px; font-size: 14.4px"
+            >
+              Reserve
+            </a>
+
+            <button
+              type="button"
+              data-menu-toggle
+              aria-controls="mobile-menu"
+              aria-expanded="false"
+              aria-label="Open menu"
+              class="md:hidden inline-flex items-center justify-center w-5 h-5 rounded-full text-bronze hover:bg-bronze/10 transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="3" y1="6" x2="17" y2="6" />
+                <line x1="3" y1="10" x2="17" y2="10" />
+                <line x1="3" y1="14" x2="17" y2="14" />
+              </svg>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Mobile dropdown -->
+        <div
+          id="mobile-menu"
+          data-mobile-menu
+          class="hidden md:hidden mt-1 rounded-2xl bg-ivory border border-mist-gray shadow-card overflow-hidden"
+        >
+          <ul class="flex flex-col py-1">
+            <li><a class="nav-link block" href="#about">About</a></li>
+            <li><a class="nav-link block" href="#menu">Menu</a></li>
+            <li><a class="nav-link block" href="#gallery">Gallery</a></li>
+            <li><a class="nav-link block" href="#contact">Contact</a></li>
+            <li class="px-2 pt-1 pb-2">
+              <a href="#contact" class="btn btn-primary w-full">Reserve</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section
+        id="top"
+        class="relative overflow-hidden bg-warm-stone bg-hero-grain"
+        style="min-height: 600px"
+      >
+        <!-- Decorative photo (right side, desktop) -->
+        <div
+          class="hidden lg:block absolute top-0 right-0 h-full w-1/2"
+          aria-hidden="true"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80"
+            alt=""
+            class="w-full h-full object-cover"
+            loading="eager"
+            decoding="async"
+          />
+          <div
+            class="absolute inset-0"
+            style="
+              background: linear-gradient(
+                90deg,
+                #f3efe8 0%,
+                rgba(243, 239, 232, 0.55) 35%,
+                rgba(243, 239, 232, 0) 100%
+              );
+            "
+          ></div>
+        </div>
+
+        <div class="container-x relative pt-16 md:pt-20 lg:pt-24 pb-10 md:pb-14 lg:pb-16">
+          <div class="max-w-2xl pt-8 md:pt-10" data-reveal-stagger>
+            <p class="eyebrow flex items-center gap-2 mb-3" data-reveal>
+              <span class="hairline" aria-hidden="true"></span>
+              Est. 2017 — Seasonal & Heritage
+            </p>
+
+            <h1 class="t-display text-soft-black mb-3" data-reveal>
+              A sunlit table,<br />
+              shaped by stone, <span class="text-bronze">bronze</span>, and the season.
+            </h1>
+
+            <p class="t-body text-soft-black/80 mb-5 max-w-xl" data-reveal>
+              SENYARA is a modern heritage dining room where slow-cooked traditions
+              meet refined, contemporary plating. We source from coastal farms and
+              wood-fired kitchens, and we set the table for unhurried evenings.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-2" data-reveal>
+              <a href="#contact" class="btn btn-primary">Reserve a table</a>
+              <a href="#menu" class="btn btn-secondary">View the menu</a>
+            </div>
+
+            <!-- Meta strip -->
+            <dl class="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-3 max-w-lg" data-reveal>
+              <div>
+                <dt class="t-caption text-bronze">Hours</dt>
+                <dd class="t-body-sm text-soft-black mt-0.5">
+                  Tue – Sun · 17:00 – 23:00
+                </dd>
+              </div>
+              <div>
+                <dt class="t-caption text-bronze">Cuisine</dt>
+                <dd class="t-body-sm text-soft-black mt-0.5">
+                  Seasonal · Wood-fire
+                </dd>
+              </div>
+              <div class="col-span-2 sm:col-span-1">
+                <dt class="t-caption text-bronze">Location</dt>
+                <dd class="t-body-sm text-soft-black mt-0.5">
+                  Jl. Senopati 22, Jakarta
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section bg-soft-sand">
+        <div class="container-x">
+          <div class="grid lg:grid-cols-12 gap-5 lg:gap-8 items-center">
+            <!-- Image -->
+            <div class="lg:col-span-5 order-2 lg:order-1" data-reveal="left">
+              <div class="relative">
+                <img
+                  src="https://images.unsplash.com/photo-1592861956120-e524fc739696?auto=format&fit=crop&w=1100&q=80"
+                  alt="Chef plating a seasonal dish in the open kitchen at SENYARA"
+                  class="w-full h-[420px] md:h-[520px] object-cover rounded-2xl shadow-soft"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div
+                  class="hidden md:block absolute -bottom-3 -right-3 card max-w-[260px]"
+                  aria-hidden="true"
+                >
+                  <p class="t-caption text-bronze mb-0.5">Head Chef</p>
+                  <p class="t-body-lg text-soft-black">Made Aryana</p>
+                  <p class="t-body text-soft-black/70 mt-0.5">
+                    18 years at the pass — Bali, Lyon, and Copenhagen.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Copy -->
+            <div class="lg:col-span-7 order-1 lg:order-2" data-reveal-stagger>
+              <p class="eyebrow mb-3" data-reveal>Our story</p>
+              <h2 class="t-h1 text-soft-black mb-3" data-reveal>
+                A heritage kitchen, told in a contemporary voice.
+              </h2>
+              <p class="t-body text-soft-black/85 mb-2" data-reveal>
+                SENYARA began with a single hearth in a renovated colonial
+                warehouse. We rebuilt it room by room around natural light,
+                untreated stone, and reclaimed teak — a quiet stage for the
+                produce we love.
+              </p>
+              <p class="t-body text-soft-black/85 mb-4" data-reveal>
+                The menu changes with the harvest. Heirloom rice, line-caught
+                snapper, smoked goat, charcoal-grilled greens — each plate
+                respects its origin and the hands that grew it.
+              </p>
+
+              <div class="grid sm:grid-cols-3 gap-2" data-reveal-stagger data-reveal>
+                <div class="card" data-reveal>
+                  <p class="t-caption text-bronze mb-0.5">01</p>
+                  <p class="t-body-lg text-soft-black mb-0.5">Seasonal</p>
+                  <p class="t-body text-soft-black/70">
+                    Menus shift every six weeks with the local harvest.
+                  </p>
+                </div>
+                <div class="card" data-reveal>
+                  <p class="t-caption text-bronze mb-0.5">02</p>
+                  <p class="t-body-lg text-soft-black mb-0.5">Wood-fire</p>
+                  <p class="t-body text-soft-black/70">
+                    A custom oven of brick and bronze anchors the kitchen.
+                  </p>
+                </div>
+                <div class="card" data-reveal>
+                  <p class="t-caption text-bronze mb-0.5">03</p>
+                  <p class="t-body-lg text-soft-black mb-0.5">Sourced near</p>
+                  <p class="t-body text-soft-black/70">
+                    Twelve growers within a ninety-kilometer radius.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MENU PREVIEW ============ -->
+      <section id="menu" class="section bg-warm-stone">
+        <div class="container-x">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-3 mb-6" data-reveal-stagger>
+            <div class="max-w-xl" data-reveal>
+              <p class="eyebrow mb-2">The carte</p>
+              <h2 class="t-h1 text-soft-black mb-2">
+                Signature plates, currently on the table.
+              </h2>
+              <p class="t-body text-soft-black/80">
+                A short selection from this season&rsquo;s menu. Tasting menus
+                of five and seven courses are available nightly.
+              </p>
+            </div>
+            <a href="#contact" class="btn btn-secondary self-start md:self-auto" data-reveal>
+              Request full menu
+            </a>
+          </div>
+
+          <ul
+            class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"
+            role="list"
+            data-reveal-stagger
+          >
+            <!-- Item 1 -->
+            <li class="card flex flex-col overflow-hidden p-0" data-reveal>
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80"
+                  alt="Charred heirloom tomatoes on whipped buffalo cream"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="p-3 flex-1 flex flex-col">
+                <p class="t-caption text-bronze mb-0.5">Open hearth</p>
+                <h3 class="t-h3 text-soft-black mb-1">
+                  Charred Heirloom Tomato
+                </h3>
+                <p class="t-body text-soft-black/75 flex-1">
+                  Whipped buffalo cream, smoked olive oil, garden basil,
+                  toasted sourdough crumb.
+                </p>
+                <div class="flex items-baseline justify-between mt-2 pt-2 border-t border-mist-gray">
+                  <span class="t-body-sm text-soft-black/60">Course one</span>
+                  <span class="t-body-lg text-bronze">IDR 145k</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 2 -->
+            <li class="card flex flex-col overflow-hidden p-0" data-reveal>
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=80"
+                  alt="Pan-roasted line-caught snapper with brown butter"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="p-3 flex-1 flex flex-col">
+                <p class="t-caption text-bronze mb-0.5">From the coast</p>
+                <h3 class="t-h3 text-soft-black mb-1">
+                  Line-caught Snapper
+                </h3>
+                <p class="t-body text-soft-black/75 flex-1">
+                  Brown butter, fermented chili, kaffir lime leaf, charred
+                  baby leek.
+                </p>
+                <div class="flex items-baseline justify-between mt-2 pt-2 border-t border-mist-gray">
+                  <span class="t-body-sm text-soft-black/60">Course three</span>
+                  <span class="t-body-lg text-bronze">IDR 285k</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 3 -->
+            <li class="card flex flex-col overflow-hidden p-0" data-reveal>
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80"
+                  alt="Slow-smoked goat shoulder served with pickled shallots"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="p-3 flex-1 flex flex-col">
+                <p class="t-caption text-bronze mb-0.5">Heritage</p>
+                <h3 class="t-h3 text-soft-black mb-1">
+                  Twelve-hour Goat Shoulder
+                </h3>
+                <p class="t-body text-soft-black/75 flex-1">
+                  Wood-smoked, lacquered with tamarind, pickled shallot, warm
+                  flatbread.
+                </p>
+                <div class="flex items-baseline justify-between mt-2 pt-2 border-t border-mist-gray">
+                  <span class="t-body-sm text-soft-black/60">Course four</span>
+                  <span class="t-body-lg text-bronze">IDR 320k</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 4 -->
+            <li class="card flex flex-col overflow-hidden p-0" data-reveal>
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80"
+                  alt="Hand-rolled pasta with brown butter and aged cheese"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="p-3 flex-1 flex flex-col">
+                <p class="t-caption text-bronze mb-0.5">Pasta fresca</p>
+                <h3 class="t-h3 text-soft-black mb-1">
+                  Brown Butter Cavatelli
+                </h3>
+                <p class="t-body text-soft-black/75 flex-1">
+                  Aged sheep&rsquo;s milk cheese, sage, cracked black pepper,
+                  toasted hazelnut.
+                </p>
+                <div class="flex items-baseline justify-between mt-2 pt-2 border-t border-mist-gray">
+                  <span class="t-body-sm text-soft-black/60">Course two</span>
+                  <span class="t-body-lg text-bronze">IDR 175k</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 5 -->
+            <li class="card flex flex-col overflow-hidden p-0" data-reveal>
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=80"
+                  alt="Charcoal-grilled greens with miso butter"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="p-3 flex-1 flex flex-col">
+                <p class="t-caption text-bronze mb-0.5">Garden</p>
+                <h3 class="t-h3 text-soft-black mb-1">
+                  Coal-grilled Greens
+                </h3>
+                <p class="t-body text-soft-black/75 flex-1">
+                  Charred mustard leaf, white miso butter, smoked almond,
+                  finger lime.
+                </p>
+                <div class="flex items-baseline justify-between mt-2 pt-2 border-t border-mist-gray">
+                  <span class="t-body-sm text-soft-black/60">Side</span>
+                  <span class="t-body-lg text-bronze">IDR 95k</span>
+                </div>
+              </div>
+            </li>
+
+            <!-- Item 6 -->
+            <li class="card flex flex-col overflow-hidden p-0" data-reveal>
+              <div class="aspect-[4/3] overflow-hidden">
+                <img
+                  src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80"
+                  alt="Burnt honey panna cotta with stone fruit"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="p-3 flex-1 flex flex-col">
+                <p class="t-caption text-bronze mb-0.5">Sweet</p>
+                <h3 class="t-h3 text-soft-black mb-1">
+                  Burnt Honey Panna Cotta
+                </h3>
+                <p class="t-body text-soft-black/75 flex-1">
+                  Roasted stone fruit, wildflower honey, candied buckwheat,
+                  fresh cream.
+                </p>
+                <div class="flex items-baseline justify-between mt-2 pt-2 border-t border-mist-gray">
+                  <span class="t-body-sm text-soft-black/60">Dessert</span>
+                  <span class="t-body-lg text-bronze">IDR 110k</span>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery" class="section bg-soft-sand">
+        <div class="container-x">
+          <div class="max-w-xl mb-6" data-reveal>
+            <p class="eyebrow mb-2">In the room</p>
+            <h2 class="t-h1 text-soft-black mb-2">
+              Stone, light, and a slow afternoon.
+            </h2>
+            <p class="t-body text-soft-black/80">
+              The dining room was rebuilt around natural materials and
+              afternoon light. Every detail, from the bronze table runners to
+              the open hearth, was made by a regional artisan.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-3" data-reveal-stagger>
+            <figure class="row-span-2 col-span-2 md:col-span-2 md:row-span-2 overflow-hidden rounded-2xl" data-reveal>
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80"
+                alt="The SENYARA dining room with warm stone walls and bronze fixtures"
+                class="w-full h-full object-cover aspect-[4/3] md:aspect-auto md:h-full"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl" data-reveal>
+              <img
+                src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80"
+                alt="Open hearth and copper pans in the SENYARA kitchen"
+                class="w-full h-full object-cover aspect-square"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl" data-reveal>
+              <img
+                src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?auto=format&fit=crop&w=900&q=80"
+                alt="A glass of natural wine on a reclaimed teak table"
+                class="w-full h-full object-cover aspect-square"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl" data-reveal>
+              <img
+                src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+                alt="Quiet corner with linen-draped chairs and morning light"
+                class="w-full h-full object-cover aspect-square"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+
+            <figure class="overflow-hidden rounded-2xl" data-reveal>
+              <img
+                src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=900&q=80"
+                alt="Hand-thrown ceramic plates stacked on a stone counter"
+                class="w-full h-full object-cover aspect-square"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section bg-warm-stone">
+        <div class="container-x">
+          <div class="grid lg:grid-cols-12 gap-5 lg:gap-8">
+            <!-- Info side -->
+            <div class="lg:col-span-5" data-reveal="left">
+              <p class="eyebrow mb-2">Reserve & visit</p>
+              <h2 class="t-h1 text-soft-black mb-3">
+                We&rsquo;ll set the table.
+              </h2>
+              <p class="t-body text-soft-black/80 mb-4 max-w-md">
+                Reservations are open seven days in advance. For private
+                dinners, chef&rsquo;s table, or larger parties, message us on
+                WhatsApp and our team will respond within the hour.
+              </p>
+
+              <!-- WhatsApp CTA -->
+              <a
+                href="https://wa.me/6281234567890?text=Hello%20SENYARA%2C%20I%27d%20like%20to%20reserve%20a%20table."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-cta inline-flex items-center gap-2 mb-5"
+                aria-label="Reserve via WhatsApp"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19.11 17.39c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.58-1.88-1.76-2.2-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54l-.61-.01c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.26.16.21 2.22 3.39 5.39 4.76.75.32 1.34.51 1.8.66.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.51.26-.74.26-1.37.18-1.51-.08-.13-.29-.21-.61-.37zM12.04 21.45c-1.85 0-3.66-.5-5.25-1.45L3 21l1.04-3.71c-1.04-1.7-1.59-3.65-1.59-5.66C2.45 6.27 6.77 1.95 12.04 1.95c2.56 0 4.96 1 6.77 2.81 1.81 1.81 2.81 4.21 2.81 6.77-.01 5.27-4.32 9.59-9.58 9.92zm0-21.45C5.78 0 0.7 5.08.7 11.34c0 2.07.55 4.09 1.59 5.86L0 24l6.92-2.21c1.69.92 3.59 1.41 5.52 1.41 6.26 0 11.34-5.08 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02C18.32 1.69 15.07.5 12.04 0z"
+                  />
+                </svg>
+                <span>Message on WhatsApp</span>
+              </a>
+
+              <!-- Info grid -->
+              <dl class="grid sm:grid-cols-2 gap-3">
+                <div>
+                  <dt class="t-caption text-bronze mb-0.5">Address</dt>
+                  <dd class="t-body text-soft-black">
+                    Jl. Senopati 22<br />
+                    Kebayoran Baru<br />
+                    Jakarta Selatan 12190
+                  </dd>
+                </div>
+                <div>
+                  <dt class="t-caption text-bronze mb-0.5">Hours</dt>
+                  <dd class="t-body text-soft-black">
+                    Tuesday – Sunday<br />
+                    17:00 – 23:00<br />
+                    Closed Mondays
+                  </dd>
+                </div>
+                <div>
+                  <dt class="t-caption text-bronze mb-0.5">Phone</dt>
+                  <dd class="t-body text-soft-black">
+                    <a class="hover:text-bronze" href="tel:+6281234567890"
+                      >+62 812 3456 7890</a
+                    >
+                  </dd>
+                </div>
+                <div>
+                  <dt class="t-caption text-bronze mb-0.5">Email</dt>
+                  <dd class="t-body text-soft-black">
+                    <a
+                      class="hover:text-bronze"
+                      href="mailto:reserve@senyara.co"
+                      >reserve@senyara.co</a
+                    >
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Form side -->
+            <div class="lg:col-span-7" data-reveal="right">
+              <form
+                class="card-dark"
+                aria-label="Reservation request"
+                onsubmit="event.preventDefault(); this.querySelector('[data-form-success]').classList.remove('hidden');"
+              >
+                <p class="eyebrow mb-2" style="color: #b08a5a">
+                  Reservation request
+                </p>
+                <h3 class="t-h2 mb-3" style="color: #f3efe8">
+                  Tell us a little about your evening.
+                </h3>
+
+                <div class="grid sm:grid-cols-2 gap-2 mb-2">
+                  <div>
+                    <label
+                      for="firstName"
+                      class="t-body-sm block mb-0.5"
+                      style="color: #f3efe8"
+                      >First name</label
+                    >
+                    <input
+                      id="firstName"
+                      name="firstName"
+                      type="text"
+                      autocomplete="given-name"
+                      required
+                      class="input"
+                      placeholder="Aria"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="lastName"
+                      class="t-body-sm block mb-0.5"
+                      style="color: #f3efe8"
+                      >Last name</label
+                    >
+                    <input
+                      id="lastName"
+                      name="lastName"
+                      type="text"
+                      autocomplete="family-name"
+                      required
+                      class="input"
+                      placeholder="Wijaya"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-2 mb-2">
+                  <div>
+                    <label
+                      for="email"
+                      class="t-body-sm block mb-0.5"
+                      style="color: #f3efe8"
+                      >Email</label
+                    >
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      required
+                      class="input"
+                      placeholder="aria@example.com"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="party"
+                      class="t-body-sm block mb-0.5"
+                      style="color: #f3efe8"
+                      >Party size</label
+                    >
+                    <input
+                      id="party"
+                      name="party"
+                      type="number"
+                      min="1"
+                      max="20"
+                      required
+                      class="input"
+                      placeholder="2"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-2 mb-2">
+                  <div>
+                    <label
+                      for="date"
+                      class="t-body-sm block mb-0.5"
+                      style="color: #f3efe8"
+                      >Date</label
+                    >
+                    <input
+                      id="date"
+                      name="date"
+                      type="date"
+                      required
+                      class="input"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      for="time"
+                      class="t-body-sm block mb-0.5"
+                      style="color: #f3efe8"
+                      >Time</label
+                    >
+                    <input
+                      id="time"
+                      name="time"
+                      type="time"
+                      required
+                      class="input"
+                    />
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label
+                    for="notes"
+                    class="t-body-sm block mb-0.5"
+                    style="color: #f3efe8"
+                    >Notes (optional)</label
+                  >
+                  <textarea
+                    id="notes"
+                    name="notes"
+                    class="textarea"
+                    placeholder="Dietary preferences, occasion, seating requests…"
+                  ></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-2 sm:items-center">
+                  <button type="submit" class="btn btn-primary">
+                    Send reservation
+                  </button>
+                  <p class="t-body-sm" style="color: rgba(243, 239, 232, 0.7)">
+                    We confirm every reservation within one hour.
+                  </p>
+                </div>
+
+                <p
+                  data-form-success
+                  class="hidden mt-3 t-body-sm"
+                  style="color: #b08a5a"
+                  role="status"
+                >
+                  Thank you. Your request has been received — we&rsquo;ll be in
+                  touch shortly.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-soft-black text-warm-stone">
+      <div class="container-x py-8">
+        <div class="grid md:grid-cols-3 gap-5 items-start">
+          <div>
+            <div class="flex items-center gap-1 mb-2">
+              <span
+                class="inline-flex items-center justify-center w-5 h-5 rounded-full"
+                style="background-color: #b08a5a"
+                aria-hidden="true"
+              >
+                <span class="block w-1 h-1 bg-ink-black rounded-full"></span>
+              </span>
+              <span class="t-body-lg tracking-widest" style="color: #f3efe8"
+                >SENYARA</span
+              >
+            </div>
+            <p class="t-body" style="color: rgba(243, 239, 232, 0.7)">
+              A modern heritage dining room in the heart of Jakarta.
+              Sourced near, cooked slow, plated with care.
+            </p>
+          </div>
+
+          <div>
+            <p class="t-caption mb-1" style="color: #b08a5a">Visit</p>
+            <p class="t-body" style="color: rgba(243, 239, 232, 0.85)">
+              Jl. Senopati 22<br />
+              Kebayoran Baru, Jakarta Selatan
+            </p>
+          </div>
+
+          <div>
+            <p class="t-caption mb-1" style="color: #b08a5a">Connect</p>
+            <ul class="space-y-0.5">
+              <li>
+                <a
+                  class="t-body hover:text-bronze transition-colors"
+                  href="mailto:reserve@senyara.co"
+                  style="color: rgba(243, 239, 232, 0.85)"
+                  >reserve@senyara.co</a
+                >
+              </li>
+              <li>
+                <a
+                  class="t-body hover:text-bronze transition-colors"
+                  href="tel:+6281234567890"
+                  style="color: rgba(243, 239, 232, 0.85)"
+                  >+62 812 3456 7890</a
+                >
+              </li>
+              <li>
+                <a
+                  class="t-body hover:text-bronze transition-colors"
+                  href="https://wa.me/6281234567890"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style="color: rgba(243, 239, 232, 0.85)"
+                  >WhatsApp</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="mt-6 pt-3 border-t flex flex-col md:flex-row justify-between gap-1"
+          style="border-color: rgba(176, 138, 90, 0.15)"
+        >
+          <p class="t-caption" style="color: rgba(243, 239, 232, 0.55)">
+            © <span data-year>2026</span> SENYARA. All rights reserved.
+          </p>
+          <p class="t-caption" style="color: rgba(243, 239, 232, 0.55)">
+            Crafted with care · Jakarta
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp button -->
+    <a
+      href="https://wa.me/6281234567890?text=Hello%20SENYARA%2C%20I%27d%20like%20to%20reserve%20a%20table."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fixed bottom-3 right-3 z-50 inline-flex items-center justify-center w-7 h-7 rounded-full btn-cta"
+      style="padding: 0; height: 56px; width: 56px"
+      aria-label="Chat with SENYARA on WhatsApp"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path
+          d="M19.11 17.39c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.18.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.58-1.88-1.76-2.2-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54l-.61-.01c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.26.16.21 2.22 3.39 5.39 4.76.75.32 1.34.51 1.8.66.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.51.26-.74.26-1.37.18-1.51-.08-.13-.29-.21-.61-.37zM12.04 21.45c-1.85 0-3.66-.5-5.25-1.45L3 21l1.04-3.71c-1.04-1.7-1.59-3.65-1.59-5.66C2.45 6.27 6.77 1.95 12.04 1.95c2.56 0 4.96 1 6.77 2.81 1.81 1.81 2.81 4.21 2.81 6.77-.01 5.27-4.32 9.59-9.58 9.92zm0-21.45C5.78 0 0.7 5.08.7 11.34c0 2.07.55 4.09 1.59 5.86L0 24l6.92-2.21c1.69.92 3.59 1.41 5.52 1.41 6.26 0 11.34-5.08 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02C18.32 1.69 15.07.5 12.04 0z"
+        />
+      </svg>
+    </a>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,326 @@
+/* SENYARA — Tailwind Entry */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base layer ---------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-warm-stone text-soft-black font-sans;
+    font-size: 14.4px;
+    line-height: 24px;
+  }
+
+  /* Headings inherit display family */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans text-soft-black;
+  }
+
+  /* Focus visible — accessibility */
+  :focus-visible {
+    outline: 2px solid #B08A5A;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Selection */
+  ::selection {
+    background-color: rgba(176, 138, 90, 0.25);
+    color: #11100F;
+  }
+}
+
+/* ---------- Reusable component classes ---------- */
+@layer components {
+  /* Layout container — 8px aligned */
+  .container-x {
+    @apply max-w-container mx-auto px-3 md:px-5 lg:px-6;
+  }
+
+  /* Section vertical rhythm */
+  .section {
+    @apply py-10 md:py-12 lg:py-16;
+  }
+
+  /* ---------- Typography helpers ---------- */
+  .t-display {
+    @apply font-sans;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 700;
+    letter-spacing: 0px;
+  }
+  @screen md {
+    .t-display {
+      font-size: 48px;
+      line-height: 60px;
+    }
+  }
+
+  .t-h1 {
+    @apply font-sans;
+    font-size: 28px;
+    line-height: 36px;
+    font-weight: 600;
+  }
+  @screen md {
+    .t-h1 {
+      font-size: 36px;
+      line-height: 48px;
+    }
+  }
+
+  .t-h2 {
+    @apply font-sans;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 600;
+  }
+  @screen md {
+    .t-h2 {
+      font-size: 28px;
+      line-height: 36px;
+    }
+  }
+
+  .t-h3 {
+    @apply font-sans;
+    font-size: 20.8px;
+    line-height: 31.2px;
+    font-weight: 500;
+  }
+
+  .t-body-lg {
+    @apply font-sans;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+  }
+
+  .t-body {
+    @apply font-serif;
+    font-size: 14.4px;
+    line-height: 24px;
+    font-weight: 400;
+  }
+
+  .t-body-sm {
+    @apply font-sans;
+    font-size: 13.6px;
+    line-height: 20.4px;
+    font-weight: 500;
+  }
+
+  .t-caption {
+    @apply font-sans;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  /* Eyebrow label — bronze caption used above headings */
+  .eyebrow {
+    @apply t-caption text-bronze;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    @apply inline-flex items-center justify-center select-none transition-colors duration-200 ease-out font-sans;
+    font-size: 16px;
+    font-weight: 600;
+    height: 48px;
+    padding: 12px 32px;
+    border-radius: 24px;
+    line-height: 24px;
+    white-space: nowrap;
+  }
+
+  .btn-primary {
+    background-color: #B08A5A;
+    color: #11100F;
+  }
+  .btn-primary:hover {
+    background-color: #9A774A;
+  }
+
+  .btn-secondary {
+    background-color: transparent;
+    color: #B08A5A;
+    border: 1px solid #B08A5A;
+  }
+  .btn-secondary:hover {
+    background-color: rgba(176, 138, 90, 0.08);
+  }
+
+  .btn-ghost {
+    background-color: transparent;
+    color: #B08A5A;
+    height: auto;
+    padding: 4px 24px;
+  }
+  .btn-ghost:hover {
+    background-color: rgba(176, 138, 90, 0.10);
+  }
+
+  .btn-cta {
+    background-color: #1F9D6E;
+    color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(31, 157, 110, 0.3);
+  }
+  .btn-cta:hover {
+    background-color: #178A5E;
+    box-shadow: 0 6px 16px rgba(31, 157, 110, 0.4);
+  }
+
+  /* ---------- Navigation links ---------- */
+  .nav-link {
+    @apply t-body-sm transition-colors duration-200 ease-out;
+    color: #B08A5A;
+    padding: 8px 16px;
+    border-radius: 8px;
+  }
+  .nav-link:hover {
+    color: #11100F;
+    background-color: rgba(176, 138, 90, 0.08);
+  }
+  .nav-link.is-active {
+    color: #B08A5A;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  /* ---------- Cards ---------- */
+  .card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E4DC;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    padding: 24px;
+    border-radius: 12px;
+  }
+
+  .card-dark {
+    background-color: #232220;
+    color: #F3EFE8;
+    border: 1px solid rgba(176, 138, 90, 0.15);
+    padding: 32px;
+    border-radius: 12px;
+  }
+
+  /* ---------- Inputs ---------- */
+  .input,
+  .textarea {
+    @apply w-full font-serif;
+    background-color: #FFFFFF;
+    border: 1px solid #E9E4DC;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14.4px;
+    line-height: 24px;
+    color: #232220;
+    transition: border-color 200ms ease, box-shadow 200ms ease;
+  }
+  .input::placeholder,
+  .textarea::placeholder {
+    color: rgba(35, 34, 32, 0.45);
+  }
+  .input:focus,
+  .textarea:focus {
+    outline: none;
+    border-color: #B08A5A;
+    box-shadow: 0 0 0 3px rgba(176, 138, 90, 0.15);
+  }
+  .textarea {
+    min-height: 144px;
+    resize: vertical;
+  }
+
+  /* ---------- Divider ---------- */
+  .divider {
+    height: 1px;
+    background-color: #E9E4DC;
+    width: 100%;
+  }
+
+  /* Bronze hairline used for hero/section flourishes */
+  .hairline {
+    display: inline-block;
+    width: 48px;
+    height: 1px;
+    background-color: #B08A5A;
+    vertical-align: middle;
+  }
+}
+
+/* ---------- Utilities ---------- */
+@layer utilities {
+  .bg-hero-grain {
+    background-image:
+      linear-gradient(180deg, rgba(243, 239, 232, 0.0) 0%, rgba(243, 239, 232, 0.6) 100%),
+      radial-gradient(rgba(35, 34, 32, 0.05) 1px, transparent 1px);
+    background-size: auto, 4px 4px;
+  }
+}
+
+/* ---------- Scroll reveal animations ---------- */
+/* Lightweight fade-up reveal driven by IntersectionObserver in main.js.
+   Elements use [data-reveal]; once visible the .is-visible class is added. */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 24px, 0);
+  transition:
+    opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+[data-reveal="fade"] {
+  transform: none;
+}
+
+[data-reveal="left"] {
+  transform: translate3d(-24px, 0, 0);
+}
+
+[data-reveal="right"] {
+  transform: translate3d(24px, 0, 0);
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Stagger children when parent has [data-reveal-stagger]. Each child delays by 80ms. */
+[data-reveal-stagger] > [data-reveal]:nth-child(1) { transition-delay: 0ms; }
+[data-reveal-stagger] > [data-reveal]:nth-child(2) { transition-delay: 80ms; }
+[data-reveal-stagger] > [data-reveal]:nth-child(3) { transition-delay: 160ms; }
+[data-reveal-stagger] > [data-reveal]:nth-child(4) { transition-delay: 240ms; }
+[data-reveal-stagger] > [data-reveal]:nth-child(5) { transition-delay: 320ms; }
+[data-reveal-stagger] > [data-reveal]:nth-child(6) { transition-delay: 400ms; }
+
+/* Header elevation when scrolled */
+[data-header].is-scrolled nav {
+  box-shadow: 0 8px 24px rgba(35, 34, 32, 0.08);
+  background-color: rgba(243, 239, 232, 0.92);
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-reveal],
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
